@@ -1,5 +1,5 @@
 /* Service Worker Cache First para App Shell */
-var CACHE_NAME = 'camara-static-v1';
+var CACHE_NAME = 'camara-static-v3';
 var STATIC_FILES = [
   './',
   './index.html',
